@@ -1,0 +1,29 @@
+[server]
+# Maximum upload size in MB (set to 10MB to match application requirements)
+maxUploadSize = 10
+
+# Enable CORS for local development
+enableCORS = false
+
+# Enable XSRF protection
+enableXsrfProtection = true
+
+[browser]
+# Automatically open browser on server start
+gatherUsageStats = false
+
+[theme]
+# Clean, professional theme for the application
+primaryColor = "#4CAF50"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F5"
+textColor = "#212121"
+font = "sans serif"
+
+[runner]
+# Automatically rerun on file changes during development
+fastReruns = true
+
+# Prevent memory issues with large images
+# Set max message size to 200MB to handle large processed images
+maxMessageSize = 200
